@@ -1,6 +1,8 @@
 Welcome to the M2UF4_EAF1_RA1 wiki!
 
-**1 Instal.lació SGBD Postgresql en entorn virtual**
+# **1 Instal.lació SGBD Postgresql en entorn virtual**
+
+---
 
 1. Instal.lació d’un sgbd Postgresql en un entorn virtual Ubuntu Server 16.04.03
 
@@ -16,7 +18,9 @@ gràfic. Es recomana utilitzar XFCE ( el més lleuger i menys ocupa).
 5. Es recomana així mateix instal.lar els programes Synaptic ( gestió de paquets) i geany
 (editor de text).
 
-**2 Configuració sistema**
+# **2 Configuració sistema**
+
+---
 
 Per motius de seguretat i exemple de bones pràctiques, es crearan tres usuaris diferents en
 el sistema i en el SGBD ( però com detallem no tindran els mateixos permisos en un lloc que en
@@ -31,7 +35,9 @@ serà un usuari «normal».
 3. Usuari: No tindrà permisos especials ni en el sistema ni en el SGBD, però podra accedir a
 tots dos.
 
-**3 Configuració SGBD Postgresql**
+# **3 Configuració SGBD Postgresql**
+
+---
 
 Per defecte el SGBD Posgresql crea un usuari postgres al sistema, una base de
 dades postgres i un usuari del gestor postgres. Per accedir a una base de dades s’utilitza la funció
@@ -52,7 +58,9 @@ schema i altre data.
 5. Instal.lar i configurar el programa phppgadmin: que ens donara accés via web al nostre
 gestor
 
-**4 Utilització bàsica Postgresql**
+# **4 Utilització bàsica Postgresql**
+
+---
 
 Per acavar seria desitjable tindre nocions bàsiques sobre la utilització del terminal i
 del nostre SGBD.
