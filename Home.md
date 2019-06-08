@@ -19,13 +19,10 @@ funcionar (paquet LAMP).
 5. Es recomana així mateix instal.lar els programes Synaptic (gestió de paquets) i geany
 (editor de text).
 
- - sudo apt install synaptic -y
-
- - sudo add-apt-repository ppa:geany-dev/ppa 
-
- - sudo apt update 
-
- - sudo apt install geany geany-plugin-* -y
+  - sudo apt install synaptic -y
+  - sudo add-apt-repository ppa:geany-dev/ppa 
+  - sudo apt update 
+  - sudo apt install geany geany-plugin-* -y
 
 # **2 Configuració sistema**
 
