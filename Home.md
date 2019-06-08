@@ -10,13 +10,19 @@ Welcome to the M2UF4_EAF1_RA1 wiki!
 LTS de Server.
 
 3. A partir d’una instal.lació mínima, feu la instal.lació dels paquets necessaris per poder
-funcionar ( paquet LAMP).
+funcionar (paquet LAMP).
 
-4. Per facilitar la feina i fer més intuitiu i visual el sistema, instal.leu i configureu un escriptori
-gràfic. Es recomana utilitzar XFCE ( el més lleuger i menys ocupa).
+4. Per facilitar la feina i fer més intuitiu i visual el sistema, instal.leu i configureu un escriptori gràfic. Es recomana utilitzar XFCE (el més lleuger i menys ocupa).
 
-5. Es recomana així mateix instal.lar els programes Synaptic ( gestió de paquets) i geany
+ - sudo apt-get install xfce4 xfce4-goodies
+
+5. Es recomana així mateix instal.lar els programes Synaptic (gestió de paquets) i geany
 (editor de text).
+
+ - sudo apt install synaptic -y
+ - sudo add-apt-repository ppa:geany-dev/ppa 
+ - sudo apt update 
+ - sudo apt install geany geany-plugin-* -y
 
 # **2 Configuració sistema**
 
