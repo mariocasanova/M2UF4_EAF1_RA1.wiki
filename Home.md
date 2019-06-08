@@ -20,8 +20,11 @@ funcionar (paquet LAMP).
 (editor de text).
 
  - sudo apt install synaptic -y
+
  - sudo add-apt-repository ppa:geany-dev/ppa 
+
  - sudo apt update 
+
  - sudo apt install geany geany-plugin-* -y
 
 # **2 Configuració sistema**
