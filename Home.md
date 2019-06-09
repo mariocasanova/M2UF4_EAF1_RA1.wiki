@@ -137,6 +137,24 @@ Podrem verue la base de dades creada anteriorment.
 
 ![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/installphppgadmin.png)
 
+- Anirem al arxiu de configuració a `etc/phppgadmin/config.inc.php`
+
+configphpp
+
+- Editarem la linea `extra_login_security` a **false**
+
+- Seguidament farem un restart del servidor i ja podrem accedir a `localhost/phppgadmin`
+
+restart
+
+- Possarem les nostres dades d'autenticació del nostre usuari postgres
+
+entrada
+
+- I ja serem dins
+
+dins
+
 # **4 Utilització bàsica Postgresql**
 
 ---
@@ -144,14 +162,29 @@ Podrem verue la base de dades creada anteriorment.
 Per acabar seria desitjable tindre nocions bàsiques sobre la utilització del terminal i
 del nostre SGBD.
 
+- En postgres un cop dins, si realitzem la comanda `/?` podrem veure totes les comandes que hi ha, i que fan cada una.
+
+exemple
+
 1. Cerqueu en internet i proveu les instruccions més usuals en consola del SGBD.( Ex:
 \dt, \du, exit...)
 
 2. Executeu algunes instruccions sql en el terminal del SGBD. ( les instruccions SQL
 acaven en ;)
 
+- La comanda `dt` dona una llista de taules
+
+dt
+
+- Exit relitza un logout
+
 3. Crear un fitxer sql, utilitzant per exemple geany, i carregar-lo des de consola utilitzant la
 instrucció \i script1.sql ( vigileu el path). Podeu utilitzar com referència els fitxers de la
 base de dades pagila descarregada en activitats anteriors.
 
 4. Expliqueu alguns paràmetres de psql i el que fa realment ( sistema)
+
+- Per aquesta pregunta la nostra respota es basa en una comanda `psql --help`
+- La qual dona tota la informació sobre les posibles comandes que l'usuari utilitzarà.
+
+help
