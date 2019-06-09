@@ -139,21 +139,21 @@ Podrem verue la base de dades creada anteriorment.
 
 - Anirem al arxiu de configuració a `etc/phppgadmin/config.inc.php`
 
-configphpp
+![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/configphpp.png)
 
 - Editarem la linea `extra_login_security` a **false**
 
 - Seguidament farem un restart del servidor i ja podrem accedir a `localhost/phppgadmin`
 
-restart
+![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/restart.png)
 
 - Possarem les nostres dades d'autenticació del nostre usuari postgres
 
-entrada
+![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/entrada.png)
 
 - I ja serem dins
 
-dins
+![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/dins.png)
 
 # **4 Utilització bàsica Postgresql**
 
@@ -164,7 +164,7 @@ del nostre SGBD.
 
 - En postgres un cop dins, si realitzem la comanda `/?` podrem veure totes les comandes que hi ha, i que fan cada una.
 
-exemple
+![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/exemple.png)
 
 1. Cerqueu en internet i proveu les instruccions més usuals en consola del SGBD.( Ex:
 \dt, \du, exit...)
@@ -174,7 +174,7 @@ acaven en ;)
 
 - La comanda `dt` dona una llista de taules
 
-dt
+![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/dt.png)
 
 - Exit relitza un logout
 
@@ -187,4 +187,4 @@ base de dades pagila descarregada en activitats anteriors.
 - Per aquesta pregunta la nostra respota es basa en una comanda `psql --help`
 - La qual dona tota la informació sobre les posibles comandes que l'usuari utilitzarà.
 
-help
+![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/help.png)
