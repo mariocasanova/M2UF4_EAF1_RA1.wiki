@@ -11,6 +11,7 @@ LTS de Server.
 
 ![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/pagina.png)
 
+![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/arxiu.png)
 
 **3.** A partir d’una instal.lació mínima, feu la instal.lació dels paquets necessaris per poder
 funcionar (paquet LAMP).
