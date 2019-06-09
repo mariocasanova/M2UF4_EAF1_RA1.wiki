@@ -4,19 +4,27 @@ Welcome to the M2UF4_EAF1_RA1 wiki!
 
 ---
 
-1. Instal.lació d’un sgbd Postgresql en un entorn virtual Ubuntu Server 16.04.03
+**1.** Instal.lació d’un sgbd Postgresql en un entorn virtual Ubuntu Server 16.04.03
 
-2. Aneu a la pàgina: https://www.ubuntu.com/download/server i descarregeu la darrera versió
+**2.** Aneu a la pàgina: https://www.ubuntu.com/download/server i descarregeu la darrera versió
 LTS de Server.
 
-3. A partir d’una instal.lació mínima, feu la instal.lació dels paquets necessaris per poder
+pagina
+arxiu
+
+
+**3.** A partir d’una instal.lació mínima, feu la instal.lació dels paquets necessaris per poder
 funcionar (paquet LAMP).
 
-4. Per facilitar la feina i fer més intuitiu i visual el sistema, instal.leu i configureu un escriptori gràfic. Es recomana utilitzar XFCE (el més lleuger i menys ocupa).
+**4.** Per facilitar la feina i fer més intuitiu i visual el sistema, instal.leu i configureu un escriptori gràfic. Es recomana utilitzar XFCE (el més lleuger i menys ocupa).
 
- - sudo apt-get install xfce4 xfce4-goodies
+ - _sudo apt-get install xfce4 xfce4-goodies_
 
-5. Es recomana així mateix instal.lar els programes Synaptic (gestió de paquets) i geany
+Per iniciar l'escriptori realitzarem la seguent comanda: 
+ 
+ - _startxfce4_
+
+**5.** Es recomana així mateix instal.lar els programes Synaptic (gestió de paquets) i geany
 (editor de text).
 
   - sudo apt install synaptic -y
@@ -32,7 +40,7 @@ Per motius de seguretat i exemple de bones pràctiques, es crearan tres usuaris 
 el sistema i en el SGBD ( però com detallem no tindran els mateixos permisos en un lloc que en
 l’altre).
 
-1. AdministradorSistema : tindrà els permisos de root en el sistema ( en particular
+**1.** **AdministradorSistema** : tindrà els permisos de root en el sistema ( en particular
 instal.lar programas, accedir carpetes del sistema, crear usuaris...), però en el SGBD
 serà un usuari «normal».
 
