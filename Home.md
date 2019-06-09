@@ -9,7 +9,7 @@ Welcome to the M2UF4_EAF1_RA1 wiki!
 **2.** Aneu a la pàgina: https://www.ubuntu.com/download/server i descarregeu la darrera versió
 LTS de Server.
 
-![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/paginarxiu.png)
+![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/pagina.png)
 
 
 **3.** A partir d’una instal.lació mínima, feu la instal.lació dels paquets necessaris per poder
@@ -118,17 +118,17 @@ Podrem verue la base de dades creada anteriorment.
 
 ![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/executarcomanda.png)
 
-I aixi podrem visualitzar ja, tot el contingut de la base de dades **pagila**
+- I aixi podrem visualitzar ja, tot el contingut de la base de dades **pagila**
 
 ![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/taulapagila.png)
 
 **4.** Configurar els permisos i roles segons la descripció feta en l’apartat 2.
 
-Amb la comanda `createuser --interactive (NOM)`, tot seguit ens dira unes preguntes de permisos les quals podrem respondre amb Y o N depenent de si volem que el usuari tingui aquells permisos o no.
+- Amb la comanda `createuser --interactive (NOM)`, tot seguit ens dira unes preguntes de permisos les quals podrem respondre amb Y o N depenent de si volem que el usuari tingui aquells permisos o no.
 
 ![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/userpermissions.png)
 
-I també donarem una contraseña a cada usuari per seguretat.
+- I també donarem una contraseña a cada usuari per seguretat.
 
 ![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/userspasswd.png)
 
