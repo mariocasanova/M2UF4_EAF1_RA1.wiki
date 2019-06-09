@@ -139,7 +139,7 @@ Podrem verue la base de dades creada anteriorment.
 
 - Anirem al arxiu de configuració a `etc/phppgadmin/config.inc.php`
 
-![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/configphpp.png)
+![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/configuphpp.png)
 
 - Editarem la linea `extra_login_security` a **false**
 
