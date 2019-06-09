@@ -41,7 +41,7 @@ Per iniciar l'escriptori realitzarem la seguent comanda:
 
   - sudo apt update 
 
-![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/synaptic3.png)
+![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/synaptci3.png)
 
   - sudo apt install geany geany-plugin-* -y
 
@@ -131,7 +131,7 @@ Podrem verue la base de dades creada anteriorment.
 
 - I també donarem una contraseña a cada usuari per seguretat.
 
-![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/userspasswd.png)
+![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/userspassw.png)
 
 **5.** Instal.lar i configurar el programa phppgadmin: que ens donara accés via web al nostre gestor
 
