@@ -113,8 +113,6 @@ Podrem verue la base de dades creada anteriorment.
 
 ![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/createpagiladb.png)
 
-![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/pujarscript.png)
-
 ![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/arxiupagila.png)
 
 ![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/executarcomanda.png)
