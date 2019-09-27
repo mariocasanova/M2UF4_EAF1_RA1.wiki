@@ -84,7 +84,7 @@ Per defecte el SGBD Posgresql crea un usuari postgres al sistema, una base de
 dades postgres i un usuari del gestor postgres. Per accedir a una base de dades s’utilitza la funció
 psql base_de_dades. Això és una mica complicat i hem de procedir a configurar-lo i personalitzar-lo.
 
-![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/postgresintall.png)
+![](https://github.com/mariocasanova/M2UF4_EAF1_RA1/blob/master/postgresinstall.png)
 
 **1.** Per accedir per primer cop al SGBD haurieu d’entrar com usuari postgres utilitzant la
 instrucció: sudo -i -u postgres, i un cop estem com usuari postgres fem psql per
